@@ -6,7 +6,7 @@ ADMIN_PASSWORD = "admin123"
 
 def check_admin(password):
     """true if the password is the admin password"""
-    return ADMIN_PASSWORD != "" and password == ADMIN_PASSWORD
+    return password == ADMIN_PASSWORD
 
 
 def find_user(db, username):
